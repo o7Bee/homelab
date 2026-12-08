@@ -12,7 +12,28 @@ Nginx Proxy Manager runs in a separate LXC and handles the HTTPS hostname for Je
 
 ## Compose file
 
-The [Compose example](compose.yaml) shows the service configuration:
+Here is the [Compose file](compose.yaml):
+
+```yaml
+networks:
+  homelab:
+    external: true
+
+services:
+  jellyfin:
+    image: jellyfin/jellyfin:latest
+    container_name: jellyfin
+    restart: unless-stopped
+    ports:
+      - "8096:8096"
+    volumes:
+      - /srv/docker/jellyfin:/config
+      - /srv/media:/media:ro
+    networks:
+      - homelab
+```
+
+The volume mappings are:
 
 | Host path | Container path | Access |
 |---|---|---|
