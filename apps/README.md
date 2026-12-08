@@ -2,7 +2,7 @@
 
 The applications in my lab, grouped by what they do. Most run in Docker on worker-bee; Nginx Proxy Manager runs in its own LXC.
 
-[Home](../README.md) · [Network overview](../docs/network.md)
+[Home](../README.md) · [Network overview](../docs/network.md) · [AD lab](../docs/active-directory.md)
 
 ## Contents
 
