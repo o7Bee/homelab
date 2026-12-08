@@ -22,7 +22,7 @@ I run Jellyfin for my media library. It reads from the mergerfs media pool on wo
 
 ### Seerr
 
-The media request and discovery service alongside the library tools.
+The media request and discovery service alongside the library tools. Requests are accessible through Jellyfin.
 
 [Project](https://github.com/seerr-team/seerr)
 
