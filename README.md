@@ -50,6 +50,6 @@ The host details come from my existing hardware notes; the media-disk attachment
 
 ## Next steps
 
-I want to verify backup coverage, complete a restore test, and recheck routing after removing the unused music stack.
+I want to verify backup coverage, complete a restore test, and test the intended game-network connection after clearing the unused Docker route.
 
 *Updated December 2026.*
