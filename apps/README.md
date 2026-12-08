@@ -26,10 +26,6 @@ The media request and discovery service alongside the library tools.
 
 [Project](https://github.com/seerr-team/seerr)
 
-### Kavita and Kapowarr
-
-Kavita provides a reading interface for books and comics. Kapowarr handles comic-library management. Both run on worker-bee.
-
 ### Supporting tools
 
 | App | Role |
