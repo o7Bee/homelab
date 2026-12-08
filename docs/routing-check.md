@@ -24,6 +24,17 @@ This was a routing finding during documentation work. I haven't established that
 
 I recorded the overlap and route selection. Later, I retired Navidrome, DroppedNeedle, and slskd because I wasn't using the music stack anymore.
 
-The containers were removed and the music Compose file was disabled. That doesn't establish whether the Docker network and its connected route were removed too. I haven't recorded a new route lookup or application test, so I haven't marked the routing issue as fixed.
+The containers were removed and the music Compose file was disabled. I then checked whether that also removed the overlapping network route.
 
-The next check is to inspect the remaining networks and repeat the route lookup. If the overlap is still present, I need to confirm the current game-router configuration and intended path before changing the address plan.
+## Follow-up after retiring the music stack
+
+At **2026-12-08 04:48:40 UTC**, I listed the remaining Docker networks and repeated the route lookup on worker-bee.
+
+| Check | Observed result |
+|---|---|
+| `docker network ls` | `music_default` was still present as a bridge network |
+| Route lookup for the game gateway | Still selected the same Docker bridge and Docker source address as before |
+
+Removing the music containers hadn't removed the network or changed the selected route. The overlap remains unresolved.
+
+I haven't performed an application connection test or changed the live network during this follow-up. The next step is to inspect which containers, if any, remain attached to `music_default`. That gives me the dependency information needed before considering a separate network cleanup. After any cleanup, I would repeat the route lookup and test the intended connection; selecting a different route alone wouldn't establish that it works.
