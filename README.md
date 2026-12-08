@@ -8,7 +8,7 @@ My homelab runs on a Dell Precision 5820 with Proxmox. I use it to host services
 |---|---|
 | Virtualization | Proxmox VE with Linux and Windows VMs and LXCs |
 | Main services | Docker Compose on an Ubuntu VM called worker-bee |
-| Applications | Jellyfin, media tools, Navidrome, and other self-hosted services |
+| Applications | Jellyfin, media tools, and other self-hosted services |
 | Reverse proxy | Nginx Proxy Manager in a separate LXC |
 | Networking | OPNsense for the game network, plus a separate AD lab network |
 | Storage | LVM for the services VM; two ext4 media disks combined with mergerfs |
@@ -31,6 +31,6 @@ My homelab runs on a Dell Precision 5820 with Proxmox. I use it to host services
 
 ## Next steps
 
-I want to verify backup coverage, complete a restore test, and follow up on the network overlap.
+I want to verify backup coverage, complete a restore test, and recheck routing after removing the unused music stack.
 
 *Updated December 2026.*
