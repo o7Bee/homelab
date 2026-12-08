@@ -97,7 +97,9 @@ The [network page](../docs/network.md) shows where those guests connect.
 
 ![Playmat sign-in page with its server address hidden](images/playmat.webp)
 
-The Magic: The Gathering application I set up for use with friends. It has a configured NPM proxy host. Its deployment details will get a separate note later.
+The Magic: The Gathering application I set up for use with friends. It runs behind OPNsense, with Nginx Proxy Manager handling its HTTPS hostname.
+
+[OPNsense configuration and Playmat access](../docs/opnsense.md)
 
 The lab also has game-management and WoW guests, shown in the network diagram.
 
