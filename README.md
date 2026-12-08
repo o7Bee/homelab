@@ -2,6 +2,8 @@
 
 My homelab runs on a Dell Precision 5820 with Proxmox. I use it to host services and game servers, practice Linux administration, and learn more about networking and storage.
 
+**[Apps and services](https://github.com/o7Bee/homelab/blob/portfolio/apps-page/apps/README.md)** · [Network overview](docs/network.md)
+
 ## What I run
 
 | Area | Setup |
@@ -13,8 +15,6 @@ My homelab runs on a Dell Precision 5820 with Proxmox. I use it to host services
 | Networking | OPNsense for the game network, plus a separate AD lab network |
 | Storage | LVM for the services VM; two ext4 media disks combined with mergerfs |
 | Monitoring | Uptime Kuma, Netdata, and WUD |
-
-[Network diagram and guest layout](docs/network.md)
 
 ## Work I've done
 
