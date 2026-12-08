@@ -20,7 +20,7 @@ The applications in my lab, grouped by what they do. Most run in Docker on worke
 
 I run Jellyfin for my media library. It reads from the mergerfs media pool on worker-bee, and its hostname is configured through Nginx Proxy Manager.
 
-[Project](https://github.com/jellyfin/jellyfin)
+[Project](https://github.com/jellyfin/jellyfin) · [My Compose example](../examples/jellyfin/README.md) · [Media storage](../docs/media-storage.md)
 
 ### Seerr
 
