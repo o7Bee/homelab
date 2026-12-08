@@ -16,6 +16,8 @@ The applications in my lab, grouped by what they do. Most run in Docker on worke
 
 ### Jellyfin
 
+![Jellyfin media library](images/jellyfin.webp)
+
 I run Jellyfin for my media library. It reads from the mergerfs media pool on worker-bee, and its hostname is configured through Nginx Proxy Manager.
 
 [Project](https://github.com/jellyfin/jellyfin)
@@ -50,6 +52,8 @@ The existing download-stack timer restarts Gluetun, waits for a healthy status, 
 ## Dashboards and monitoring
 
 ### Homepage
+
+![Homepage dashboard showing infrastructure, monitoring, media, and downloads](images/homepage.webp)
 
 The dashboard for links to the lab's services.
 
@@ -88,6 +92,8 @@ The [network page](../docs/network.md) shows where those guests connect.
 ## Game applications
 
 ### Playmat
+
+![Playmat sign-in page with its server address hidden](images/playmat.webp)
 
 The Magic: The Gathering application I set up for use with friends. It has a configured NPM proxy host. Its deployment details will get a separate note later.
 
