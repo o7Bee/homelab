@@ -26,7 +26,7 @@ After moving the client to Windows 11 Pro, I repeated the join and the computer 
 |---|---|
 | Domain join returned “ACCESS IS DENIED” | The repeated join operation completed without issues |
 
-That is the completed result recorded for this case. I haven't added a separate sign-in, secure-channel, or Group Policy test to this verification, because those results weren't recorded as part of this incident.
+I haven't added a separate sign-in, secure-channel, or Group Policy test to this verification, because those results weren't recorded as part of this incident.
 
 ## What I learned
 
