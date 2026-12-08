@@ -37,4 +37,6 @@ At **2026-12-08 04:48:40 UTC**, I listed the remaining Docker networks and repea
 
 Removing the music containers hadn't removed the network or changed the selected route. The overlap remains unresolved.
 
-I haven't performed an application connection test or changed the live network during this follow-up. The next step is to inspect which containers, if any, remain attached to `music_default`. That gives me the dependency information needed before considering a separate network cleanup. After any cleanup, I would repeat the route lookup and test the intended connection; selecting a different route alone wouldn't establish that it works.
+The next read-only inspection reported `attached=0` for `music_default`, confirming no container endpoints were attached at that check.
+
+I haven't removed the network or performed an application connection test during this follow-up. An empty attachment list supports considering cleanup of the retired stack's network, but doesn't establish that the game connection works. After a separately approved cleanup, I would repeat the route lookup and test the intended connection.
