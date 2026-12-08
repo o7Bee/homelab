@@ -20,7 +20,7 @@ I moved the client to Windows 11 Pro and repeated the domain-join operation.
 
 ## Verification
 
-After that change, I reported that the computer was added without issues.
+After moving the client to Windows 11 Pro, I repeated the join and the computer was added successfully.
 
 | Before | After |
 |---|---|
