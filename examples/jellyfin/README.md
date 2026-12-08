@@ -1,31 +1,36 @@
-# Jellyfin Compose example
+# Jellyfin
 
-A small configuration example from my media setup. Jellyfin runs on worker-bee, reads from the media pool, and has a proxy-host entry in the separate Nginx Proxy Manager guest.
+![My Jellyfin library](../../apps/images/jellyfin.webp)
 
-[Compose file](compose.yaml) · [Apps page](../../apps/README.md#jellyfin) · [Media storage project](../../docs/media-storage.md)
+Jellyfin is what I use for my movies and TV shows. It's a free, open-source media server that gives the library a browsing interface with artwork, watch progress, and a continue-watching section. I also have Seerr requests accessible through Jellyfin.
 
-## What the file does
+## My setup
 
-| Setting | Purpose |
-|---|---|
-| `/srv/docker/jellyfin:/config` | Keeps Jellyfin configuration outside the container |
-| `/srv/media:/media:ro` | Gives Jellyfin read-only access to the media pool |
-| `8096:8096` | Publishes Jellyfin's HTTP port on the Docker host |
-| External `homelab` network | Connects Jellyfin to the existing Docker bridge network |
-| `restart: unless-stopped` | Sets the container restart policy |
+I run Jellyfin in Docker on worker-bee, my main Ubuntu services VM. The media comes from the mergerfs pool at `/srv/media`, which combines the internal media disk and the WD USB disk.
 
-This follows the committed configuration I reviewed for the lab. The container inventory confirms the image reference, published port, and network name; the full running configuration wasn't exported.
+Nginx Proxy Manager runs in a separate LXC and handles the HTTPS hostname for Jellyfin. Jellyfin itself listens on HTTP port 8096.
 
-## Before using it elsewhere
+## Compose file
 
-The `homelab` network must already exist, the media pool must be mounted, and the configuration directory needs suitable permissions. Adjust the paths for the destination machine.
+The [Compose example](compose.yaml) shows the service configuration:
 
-The port mapping binds on all host interfaces. Router and firewall access rules are outside this file, as is NPM's HTTPS configuration. It uses the same `latest` image tag as the recorded setup rather than a pinned build.
+| Host path | Container path | Access |
+|---|---|---|
+| `/srv/docker/jellyfin` | `/config` | Read/write |
+| `/srv/media` | `/media` | Read-only |
 
-To check the Compose configuration without starting anything, run from the repository root:
+Keeping configuration outside the container preserves it when the container is replaced. The read-only media mount lets Jellyfin read the library without writing to it through that mount.
+
+The service joins an existing Docker network called `homelab` and uses `restart: unless-stopped`. The example publishes port 8096 on all host interfaces; the router, firewall, and NPM settings are separate.
+
+If you're adapting the file, make sure the external network exists, the media is mounted, and the paths and permissions match your machine. The file uses the `latest` image tag from my recorded setup.
+
+You can check the configuration from the repository root without starting the service:
 
 ```bash
 docker compose -f examples/jellyfin/compose.yaml config --quiet
 ```
 
-This is one service example, not a complete lab deployment.
+**Resources:** [Jellyfin website](https://jellyfin.org/) · [GitHub](https://github.com/jellyfin/jellyfin) · [Compose file](compose.yaml) · [Media storage project](../../docs/media-storage.md)
+
+[Back to Apps](../../apps/README.md#jellyfin)
