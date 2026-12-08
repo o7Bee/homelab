@@ -22,6 +22,8 @@ This was a routing finding during documentation work. I haven't established that
 
 ## Outcome
 
-I recorded the overlap and route selection. I haven't changed the address plan or tested a fix.
+I recorded the overlap and route selection. Later, I retired Navidrome, DroppedNeedle, and slskd because I wasn't using the music stack anymore.
 
-Before changing either network, I need to confirm the current game-router configuration and decide how traffic from worker-bee should reach it. The follow-up would include checking the route again and testing the relevant application connection.
+The containers were removed and the music Compose file was disabled. That doesn't establish whether the Docker network and its connected route were removed too. I haven't recorded a new route lookup or application test, so I haven't marked the routing issue as fixed.
+
+The next check is to inspect the remaining networks and repeat the route lookup. If the overlap is still present, I need to confirm the current game-router configuration and intended path before changing the address plan.

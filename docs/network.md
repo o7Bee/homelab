@@ -29,6 +29,8 @@ The OPNsense VM connects to the home LAN and game bridge. The AD lab router conn
 | vmbr1 | None | AD router, domain controller, client, file server |
 | vmbr2 | None | OPNsense, game-management VM, WoW VM |
 
+The [Active Directory lab page](active-directory.md) covers the domain setup, Group Policy work, and file-share permission tests.
+
 ## What I checked
 
 In December 2026, I checked the Proxmox guest adapters and bridge definitions, worker-bee's addresses and routes, and its Docker network settings. The game gateway and subnet are from earlier troubleshooting notes that I reviewed again during the update.

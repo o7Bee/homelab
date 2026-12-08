@@ -2,7 +2,7 @@
 
 My homelab runs on a Dell Precision 5820 with Proxmox. I use it to host services and game servers, practice Linux administration, and learn more about networking and storage.
 
-**[Apps and services](https://github.com/o7Bee/homelab/blob/portfolio/apps-page/apps/README.md)** · [Network overview](docs/network.md)
+**[Apps and services](apps/README.md)** · [Network overview](docs/network.md) · [Active Directory lab](docs/active-directory.md)
 
 ## What I run
 
@@ -10,11 +10,23 @@ My homelab runs on a Dell Precision 5820 with Proxmox. I use it to host services
 |---|---|
 | Virtualization | Proxmox VE with Linux and Windows VMs and LXCs |
 | Main services | Docker Compose on an Ubuntu VM called worker-bee |
-| Applications | Jellyfin, media tools, Navidrome, and other self-hosted services |
+| Applications | Jellyfin, media tools, and other self-hosted services |
 | Reverse proxy | Nginx Proxy Manager in a separate LXC |
 | Networking | OPNsense for the game network, plus a separate AD lab network |
 | Storage | LVM for the services VM; two ext4 media disks combined with mergerfs |
 | Monitoring | Uptime Kuma, Netdata, and WUD |
+
+## Hardware
+
+| Part | Setup |
+|---|---|
+| Host | Dell Precision 5820 Tower X-Series |
+| CPU | Intel Core i7-9800X |
+| Memory | About 46 GiB |
+| Internal storage | 1 TB SSD and 1 TB HDD |
+| Additional media storage | 2 TB WD Easystore USB disk |
+
+The host details come from my existing hardware notes; the media-disk attachments were checked again in December.
 
 ## Work I've done
 
@@ -24,6 +36,12 @@ My homelab runs on a Dell Precision 5820 with Proxmox. I use it to host services
 - Built virtual networks for game services and Active Directory practice.
 - Used Linux and Proxmox tools to trace storage and routing issues.
 
+## Projects and examples
+
+- [Active Directory lab](docs/active-directory.md)
+- [Media storage expansion with mergerfs](docs/media-storage.md)
+- [Jellyfin Compose example](examples/jellyfin/README.md)
+
 ## A couple of investigations
 
 - [Checking storage at the host, VM, and media-pool layers](docs/storage-check.md)
@@ -31,6 +49,6 @@ My homelab runs on a Dell Precision 5820 with Proxmox. I use it to host services
 
 ## Next steps
 
-I want to verify backup coverage, complete a restore test, and follow up on the network overlap.
+I want to verify backup coverage, complete a restore test, and recheck routing after removing the unused music stack.
 
 *Updated December 2026.*
