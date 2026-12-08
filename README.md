@@ -42,8 +42,9 @@ The host details come from my existing hardware notes; the media-disk attachment
 - [Media storage expansion with mergerfs](docs/media-storage.md)
 - [Jellyfin Compose example](examples/jellyfin/README.md)
 
-## A couple of investigations
+## Troubleshooting
 
+- [AD support: Windows client would not join the domain](docs/ad-domain-join.md)
 - [Checking storage at the host, VM, and media-pool layers](docs/storage-check.md)
 - [Finding an overlap between Docker and the game network](docs/routing-check.md)
 

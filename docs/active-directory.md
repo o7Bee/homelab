@@ -39,8 +39,12 @@ I tested both the access I wanted to allow and the access I wanted to deny.
 
 This gave me practice connecting a user's group membership to the access they actually received, rather than stopping once the share was created.
 
+## Completed support scenario
+
+[Windows client would not join the domain](ad-domain-join.md): the original access-denied error, the edition check, the move to Windows 11 Pro, and the successful join retry.
+
 ## Next steps
 
-I want to add short support scenarios around account access, Group Policy, and file permissions, with the symptom, checks, and result written down.
+I want to add more short support scenarios around account access, Group Policy, and file permissions, with the symptom, checks, and result written down.
 
 The completed exercises above are from my earlier lab work. The four lab VMs were powered off during the December 2026 inventory; I haven't rerun those exercises for this documentation update.
