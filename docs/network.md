@@ -29,7 +29,7 @@ The OPNsense VM connects to the home LAN and game bridge. The AD lab router conn
 | vmbr1 | None | AD router, domain controller, client, file server |
 | vmbr2 | None | OPNsense, game-management VM, WoW VM |
 
-The [Active Directory lab page](active-directory.md) covers the domain setup, Group Policy work, and file-share permission tests.
+The [Active Directory lab page](active-directory.md) covers the domain setup, Group Policy work, and file-share permission tests. The [OPNsense page](opnsense.md) explains the game-router layout and Playmat's reverse-proxy and port-forward path.
 
 ## What I checked
 
