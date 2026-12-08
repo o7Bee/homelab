@@ -35,8 +35,26 @@ At **2026-12-08 04:48:40 UTC**, I listed the remaining Docker networks and repea
 | `docker network ls` | `music_default` was still present as a bridge network |
 | Route lookup for the game gateway | Still selected the same Docker bridge and Docker source address as before |
 
-Removing the music containers hadn't removed the network or changed the selected route. The overlap remains unresolved.
+Removing the music containers hadn't removed the network or changed the selected route. The overlap was still present at this check.
 
 The next read-only inspection reported `attached=0` for `music_default`, confirming no container endpoints were attached at that check.
 
-I haven't removed the network or performed an application connection test during this follow-up. An empty attachment list supports considering cleanup of the retired stack's network, but doesn't establish that the game connection works. After a separately approved cleanup, I would repeat the route lookup and test the intended connection.
+## Cleanup and verification
+
+After confirming the network had no attached containers, I removed the unused `music_default` network.
+
+At **2026-12-08 04:50:49 UTC**, I repeated the route lookup for the same game-gateway destination.
+
+| Before cleanup | After cleanup |
+|---|---|
+| Docker music bridge, using its Docker source address | `ens18`, using worker-bee's home-LAN source address and the home router as gateway |
+
+The connected Docker route was no longer selected for that destination. Removing the unused network cleared the overlapping Docker path observed in this investigation.
+
+The lookup now uses the default home-router path. It doesn't establish that the home router forwards the game subnet to OPNsense, or that the destination is reachable. No application connection test was recorded in this follow-up.
+
+## What I learned
+
+Removing the application containers didn't remove their Docker network. Checking network attachments before cleanup and repeating the same route lookup afterward gave me a concrete before-and-after result.
+
+The Docker route conflict is cleared for the tested destination. Verifying the intended path through OPNsense and the relevant application connection remains separate work.
