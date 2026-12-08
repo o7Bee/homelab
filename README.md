@@ -14,7 +14,7 @@ My homelab runs on a Dell Precision 5820 with Proxmox. I use it to host services
 | Storage | LVM for the services VM; two ext4 media disks combined with mergerfs |
 | Monitoring | Uptime Kuma, Netdata, and WUD |
 
-[Network diagram and guest layout](docs/network.md)
+[Apps and services](apps/README.md) · [Network diagram and guest layout](docs/network.md)
 
 ## Work I've done
 
