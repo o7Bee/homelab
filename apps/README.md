@@ -7,7 +7,6 @@ The applications in my lab, grouped by what they do. Most run in Docker on worke
 ## Contents
 
 - [Media](#media)
-- [Music](#music)
 - [Downloads](#downloads)
 - [Dashboards and monitoring](#dashboards-and-monitoring)
 - [Proxy and networking](#proxy-and-networking)
@@ -43,26 +42,11 @@ Kavita provides a reading interface for books and comics. Kapowarr handles comic
 | Unpackerr | Extracting downloads for the media tools |
 | Tdarr | Media processing and transcoding |
 
-## Music
-
-### Navidrome
-
-My self-hosted music server, running on worker-bee as part of the music stack.
-
-[Project](https://github.com/navidrome/navidrome)
-
-### DroppedNeedle
-
-Music requests and discovery. It runs alongside Navidrome, with slskd also present in the lab.
-
-[Project](https://github.com/DroppedNeedle/DroppedNeedle)
-
 ## Downloads
 
 | App | Role in the setup |
 |---|---|
 | qBittorrent | Download client sharing Gluetun's network namespace |
-| slskd | Soulseek client, also sharing Gluetun's network namespace |
 | Gluetun | VPN container providing that shared network namespace |
 
 The existing download-stack timer restarts Gluetun, waits for a healthy status, then restarts qBittorrent every four hours. It remains a workaround that I want to investigate further.
@@ -115,6 +99,8 @@ The lab also has game-management and WoW guests, shown in the network diagram.
 
 ---
 
-This list is based on the December 2026 inventory. Detailed setup notes can be added as I work on each area.
+This list is based on the December 2026 inventory and later changes.
+
+I retired Navidrome, DroppedNeedle, and slskd because I wasn't using the music stack anymore. Detailed setup notes can be added as I work on the remaining services.
 
 The grouped app-directory layout was inspired by [TechHut's Apps page](https://github.com/TechHutTV/homelab/tree/main/apps).
