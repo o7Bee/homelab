@@ -18,9 +18,11 @@ The applications in my lab, grouped by what they do. Most run in Docker on worke
 
 ![Jellyfin media library](images/jellyfin.webp)
 
-I run Jellyfin for my media library. It reads from the mergerfs media pool on worker-bee, and its hostname is configured through Nginx Proxy Manager.
+Jellyfin is a free, open-source media server, and it's what I use for my movies and TV shows. It brings the library into one interface with artwork, watch progress, and a continue-watching section. I also have Seerr requests accessible through Jellyfin, so I can browse the library and get to requests from the same place.
 
-[Project](https://github.com/jellyfin/jellyfin) · [My Compose example](../examples/jellyfin/README.md) · [Media storage](../docs/media-storage.md)
+It runs in Docker on worker-bee, with Nginx Proxy Manager handling HTTPS. The setup and storage details are linked below.
+
+**Resources:** [GitHub](https://github.com/jellyfin/jellyfin) · [Website](https://jellyfin.org/) · [My Compose example](../examples/jellyfin/README.md) · [Media storage](../docs/media-storage.md)
 
 ### Seerr
 
