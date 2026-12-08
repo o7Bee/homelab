@@ -37,7 +37,7 @@ At **2026-12-08 04:48:40 UTC**, I listed the remaining Docker networks and repea
 
 Removing the music containers hadn't removed the network or changed the selected route. The overlap was still present at this check.
 
-The next read-only inspection reported `attached=0` for `music_default`, confirming no container endpoints were attached at that check.
+I checked whether any containers were still using `music_default`. There weren't any attached.
 
 ## Cleanup and verification
 
@@ -57,4 +57,4 @@ The lookup now uses the default home-router path. It doesn't establish that the 
 
 Removing the application containers didn't remove their Docker network. Checking network attachments before cleanup and repeating the same route lookup afterward gave me a concrete before-and-after result.
 
-The Docker route conflict is cleared for the tested destination. Verifying the intended path through OPNsense and the relevant application connection remains separate work.
+The Docker route conflict is cleared for the tested destination. I still need to check that traffic reaches the game network through OPNsense.
