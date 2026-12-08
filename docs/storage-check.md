@@ -8,7 +8,7 @@ The media pool inside worker-bee showed plenty of free space, but the Proxmox fi
 
 Worker-bee has a media disk image stored on the host's internal HDD and a passed-through WD USB disk. Inside the VM, both media filesystems are ext4 and are combined at `/srv/media` with mergerfs.
 
-The VM's root filesystem is separate: one LVM logical volume spans three virtual disks.
+The VM's root filesystem is separate: one LVM logical volume spans three virtual disks. The [media storage project](media-storage.md) describes the completed expansion and pool layout.
 
 ## What I checked
 
