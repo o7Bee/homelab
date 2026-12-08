@@ -16,6 +16,18 @@ My homelab runs on a Dell Precision 5820 with Proxmox. I use it to host services
 | Storage | LVM for the services VM; two ext4 media disks combined with mergerfs |
 | Monitoring | Uptime Kuma, Netdata, and WUD |
 
+## Hardware
+
+| Part | Setup |
+|---|---|
+| Host | Dell Precision 5820 Tower X-Series |
+| CPU | Intel Core i7-9800X |
+| Memory | About 46 GiB |
+| Internal storage | 1 TB SSD and 1 TB HDD |
+| Additional media storage | 2 TB WD Easystore USB disk |
+
+The host details come from my existing hardware notes; the media-disk attachments were checked again in December.
+
 ## Work I've done
 
 - Set up and maintained services with Docker Compose.
@@ -23,6 +35,12 @@ My homelab runs on a Dell Precision 5820 with Proxmox. I use it to host services
 - Expanded media storage with a USB disk and mergerfs.
 - Built virtual networks for game services and Active Directory practice.
 - Used Linux and Proxmox tools to trace storage and routing issues.
+
+## Projects and examples
+
+- [Active Directory lab](docs/active-directory.md)
+- [Media storage expansion with mergerfs](docs/media-storage.md)
+- [Jellyfin Compose example](examples/jellyfin/README.md)
 
 ## A couple of investigations
 
