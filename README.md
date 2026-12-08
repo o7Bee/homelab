@@ -22,7 +22,7 @@ My homelab runs on a Dell Precision 5820 with Proxmox. I use it to host services
 |---|---|
 | Host | Dell Precision 5820 Tower X-Series |
 | CPU | Intel Core i7-9800X |
-| Memory | About 46 GiB |
+| Memory | 48 GiB DDR4 |
 | Internal storage | 1 TB SSD and 1 TB HDD |
 | Additional media storage | 2 TB WD Easystore USB disk |
 
